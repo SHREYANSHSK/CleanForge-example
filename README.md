@@ -37,22 +37,24 @@ flowchart LR
    - Stores returned JWT `accessToken` securely via `SecureStorageClient` and user ID via `LocalKeys.userId`.
    - Shows loading spinner on `AuthLoading`, error `SnackBar` on `AuthError`, and navigates to `AppRoutes.products` on `AuthLoaded`.
 
-   ![login dark image](images/login_dark.png)  ![login light image](images/login_light.png)
+   <table><tr><td><img src="images/login_dark.png" alt="login dark image" width="300"></td><td><img src="images/login_light.png" alt="login light image" width="300"></td></tr></table>
 
-   
+
 2. **Screen 2 — Product Catalog (`lib/features/products/presentation/pages/products_page.dart`)**
    - Fetches `GET https://dummyjson.com/products?limit=20` on open with pull-to-refresh support.
    - Displays thumbnail (`Image.network` with error placeholder), title, category chip, rating, and formatted `$price`.
    - Tapping a card navigates to `/products/:id`.
 
-![product dark image](images/product_dark.png)  ![product light image](images/product_light.png)
+<table><tr><td><img src="images/product_dark.png" alt="product dark image" width="300"></td><td><img src="images/product_light.png" alt="product light image" width="300"></td></tr></table>
+
 
 
 3. **Screen 3 — Product Detail (`lib/features/products/presentation/pages/product_detail_page.dart`)**
    - Calls `getProductById(id: productId)` (`GET https://dummyjson.com/products/$id`).
    - Displays full description, brand, category, stock availability badge, discount percentage, rating, and back navigation.
 
-   ![product detail dark image](images/product_detail_dark.png)  ![product detail light image](images/product_detail_light.png)
+<table><tr><td><img src="images/product_detail_dark.png" alt="product detail dark image" width="300"></td><td><img src="images/product_detail_light.png" alt="product detail light image" width="300"></td></tr></table>
+
 
 ---
 

@@ -36,13 +36,23 @@ flowchart LR
    - Pre-filled with DummyJSON test credentials (`emilys` / `emilyspass`) and a helper banner for instant demo login.
    - Stores returned JWT `accessToken` securely via `SecureStorageClient` and user ID via `LocalKeys.userId`.
    - Shows loading spinner on `AuthLoading`, error `SnackBar` on `AuthError`, and navigates to `AppRoutes.products` on `AuthLoaded`.
+
+   ![login dark image](images/login_dark.png)  ![login light image](images/login_light.png)
+
+   
 2. **Screen 2 — Product Catalog (`lib/features/products/presentation/pages/products_page.dart`)**
    - Fetches `GET https://dummyjson.com/products?limit=20` on open with pull-to-refresh support.
    - Displays thumbnail (`Image.network` with error placeholder), title, category chip, rating, and formatted `$price`.
    - Tapping a card navigates to `/products/:id`.
+
+![product dark image](images/product_dark.png)  ![product light image](images/product_light.png)
+
+
 3. **Screen 3 — Product Detail (`lib/features/products/presentation/pages/product_detail_page.dart`)**
    - Calls `getProductById(id: productId)` (`GET https://dummyjson.com/products/$id`).
    - Displays full description, brand, category, stock availability badge, discount percentage, rating, and back navigation.
+
+   ![product detail dark image](images/product_detail_dark.png)  ![product detail light image](images/product_detail_light.png)
 
 ---
 

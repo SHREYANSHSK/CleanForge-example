@@ -1,0 +1,29 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:shopforge_demo/common/resources/app_resources/app_colors.dart';
+import 'package:shopforge_demo/common/resources/app_resources/app_sizes.dart';
+
+class RCardTheme {
+  RCardTheme._();
+
+  static CardTheme lightCardTheme = CardTheme(
+    color: AppColors.white,
+    shadowColor: AppColors.black,
+    elevation: 2,
+    margin: EdgeInsets.zero,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppSizes.radiusSm),
+      side: const BorderSide(color: AppColors.surfaceDark, width: 1),
+    ),
+  );
+
+  static CardTheme darkCardTheme = CardTheme(
+    color: AppColors.surfaceDarkest,
+    shadowColor: AppColors.white,
+    elevation: 2,
+    margin: EdgeInsets.zero,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppSizes.radiusSm),
+      side: const BorderSide(color: AppColors.white, width: 1),
+    ),
+  );
+}

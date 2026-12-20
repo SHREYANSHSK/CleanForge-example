@@ -1,0 +1,14 @@
+{
+  "project_name": "shopforge_demo",
+  "package_name": "shopforge_demo",
+  "org": "com.cleanforge",
+  "state_management": "cubit",
+  "router": "go_router",
+  "http": "dio",
+  "serialization": "dart3",
+  "local_storage": "shared_preferences",
+  "error_handling": "result",
+  "lean_domain": false,
+  "flutter_version": "3.50.2",
+  "created_at": "2026-12-20T12:10:27.129824"
+}

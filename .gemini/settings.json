@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cleanforge": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "cleanforge",
+        "mcp"
+      ]
+    }
+  }
+}
